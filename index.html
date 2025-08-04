@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mystical Tarot Cards</title>
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<div class="container">
+		<canvas id="particle-canvas"></canvas>
+
+		<header>
+			<h1>Mystical Tarot Cards</h1>
+			<p class="subtitle">Hover over a card, then click to reveal your fate</p>
+		</header>
+
+		<div class="card-table">
+			<div class="cards-container" id="cards-container">
+			</div>
+		</div>
+
+		<div class="message-container" id="message-container">
+			<div class="message-card">
+				<div class="message-title" id="message-title">Your Fate</div>
+        <div class="block-text-img">
+          <div class="block-text">
+            <div class="message-text" id="message-text"></div>
+          </div>
+          <div class="block-img">
+            <div class="img-block"></div>
+          </div>
+          
+        </div>
+				
+				<button id="reshuffle-btn">Shuffle Again</button>
+			</div>
+		</div>
+
+		<footer>
+			<p>Created for entertainment purposes</p>
+      <p>All characters belong to HoYoverse</p>
+		</footer>
+	</div>
+	<script src="js/script.js"></script>
+</body>
+
+</html>
